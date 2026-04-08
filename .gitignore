@@ -1,0 +1,34 @@
+# Di terminal/command prompt, jalankan:
+cd diabetes-svm-project
+
+# Buat file .gitignore
+echo "# Python virtual environment" > .gitignore
+echo "venv/" >> .gitignore
+echo "env/" >> .gitignore
+echo "ENV/" >> .gitignore
+echo "backend/venv/" >> .gitignore
+echo "frontend/node_modules/" >> .gitignore
+echo "" >> .gitignore
+echo "# Python cache files" >> .gitignore
+echo "__pycache__/" >> .gitignore
+echo "*.pyc" >> .gitignore
+echo "*.pyo" >> .gitignore
+echo "*.pyd" >> .gitignore
+echo ".Python" >> .gitignore
+echo "" >> .gitignore
+echo "# Model files (optional - uncomment if you don't want to track them)" >> .gitignore
+echo "# backend/saved_models/" >> .gitignore
+echo "*.pkl" >> .gitignore
+echo "" >> .gitignore
+echo "# IDE files" >> .gitignore
+echo ".vscode/" >> .gitignore
+echo ".idea/" >> .gitignore
+echo "*.swp" >> .gitignore
+echo "*.swo" >> .gitignore
+echo "" >> .gitignore
+echo "# OS files" >> .gitignore
+echo ".DS_Store" >> .gitignore
+echo "Thumbs.db" >> .gitignore
+echo "" >> .gitignore
+echo "# Logs" >> .gitignore
+echo "*.log" >> .gitignore
